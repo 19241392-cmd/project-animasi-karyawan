@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbars for drawers & modals */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* Markdown prose styling inside dark glass cards */
+.prose-office {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.prose-office h1,
+.prose-office h2,
+.prose-office h3 {
+  font-weight: 600;
+  color: #f8fafc;
+  margin-top: 0.85em;
+  margin-bottom: 0.4em;
+}
+
+.prose-office h1 { font-size: 1.15rem; }
+.prose-office h2 { font-size: 1.05rem; }
+.prose-office h3 { font-size: 0.95rem; }
+
+.prose-office p {
+  margin-bottom: 0.6em;
+}
+
+.prose-office ul,
+.prose-office ol {
+  padding-left: 1.25rem;
+  margin-bottom: 0.6em;
+}
+
+.prose-office ul { list-style-type: disc; }
+.prose-office ol { list-style-type: decimal; }
+
+.prose-office li {
+  margin-bottom: 0.25em;
+}
+
+.prose-office code {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  padding: 0.1em 0.35em;
+  border-radius: 0.25rem;
+  font-size: 0.8em;
+  color: #93c5fd;
+}
+
+.prose-office pre {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-bottom: 0.75em;
+}
+
+.prose-office pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.prose-office blockquote {
+  border-left: 3px solid #60a5fa;
+  padding-left: 0.75rem;
+  color: #cbd5e1;
+  margin: 0.6em 0;
+}
+
+.prose-office table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.75em;
+  font-size: 0.8rem;
+}
+
+.prose-office th,
+.prose-office td {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.35rem 0.5rem;
+  text-align: left;
+}
+
+.prose-office th {
+  background: rgba(30, 41, 59, 0.7);
+  font-weight: 600;
+}
